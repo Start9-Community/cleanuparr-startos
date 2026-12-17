@@ -1,0 +1,13 @@
+{
+  "name": "cleanuparr-startos",
+  "dependencies": {
+    "@start9labs/start-sdk": "5.0.1",
+    "bcryptjs": "3.0.3",
+    "qbittorrent-startos": "github:Start9Labs/qbittorrent-startos#next",
+    "radarr-startos": "github:Start9Labs/radarr-startos#next",
+    "sonarr-startos": "github:Start9Labs/sonarr-startos#next"
+  },
+  "overrides": {
+    "@start9labs/start-sdk": "$@start9labs/start-sdk"
+  }
+}
