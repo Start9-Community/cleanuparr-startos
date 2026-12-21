@@ -5,7 +5,7 @@ export const manifest = setupManifest({
   id: 'cleanuparr',
   title: 'Cleanuparr',
   license: 'GPL-3.0',
-  packageRepo: 'https://github.com/BeeJoe/cleanuparr-startos',
+  packageRepo: 'https://github.com/Start9-Community/cleanuparr-startos',
   upstreamRepo: 'https://github.com/Cleanuparr/Cleanuparr',
   marketingUrl: 'https://cleanuparr.github.io',
   donationUrl: 'https://github.com/sponsors/Cleanuparr',

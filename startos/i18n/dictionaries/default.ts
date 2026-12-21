@@ -26,7 +26,6 @@ const dict = {
   'Set Admin Password': 30,
   'Reset Admin Password': 31,
   'This replaces the current password and signs out existing sessions. The username and API keys stay unchanged.': 32,
-  'This development build logs generated passwords. Use only for testing.': 33,
   'Generate a random password for the local administrator.': 34,
   'An account already exists. Run Reset Admin Password to continue.': 35,
   'Login Credentials': 36,
