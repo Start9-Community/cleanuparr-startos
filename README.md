@@ -59,7 +59,7 @@ The package checks the application database before startup. On first setup it ru
 
 ## Actions
 
-**Set Admin Password** generates a random 32-character password while the service is stopped. It creates `admin` on a fresh install and returns the username and a masked, copyable password. Save the result immediately. The package keeps no plaintext copy.
+**Set Admin Password** generates a random 32-character password while the service is stopped. It creates `admin` on a fresh install and returns the username and a masked, copyable password. Save the result immediately. The package keeps no plaintext copy. StartOS development builds can log the action result, so use those builds only for testing.
 
 Once configured, the same action appears as **Reset Admin Password**. It asks for confirmation before replacing the password, keeps the actual username and signs out current sessions. It replaces the local bcrypt hash and clears failed attempts, lockout and refresh tokens. Removing the JWT signing key forces Cleanuparr to create a new one on startup. API keys, two-factor authentication and external login settings survive.
 

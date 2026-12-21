@@ -162,6 +162,21 @@ export const setAdminPassword = sdk.Action.withoutInput(
     const configured = await storeJson
       .read((s) => s.adminConfigured)
       .const(effects)
+    const warnings = []
+    if (configured)
+      warnings.push(
+        i18n(
+          'This replaces the current password and signs out existing sessions. The username and API keys stay unchanged.',
+        ),
+      )
+    // StartOS development builds trace the entire RPC response, even when
+    // the password field is masked in the UI.
+    if (process.env.STARTOS_ENVIRONMENT?.split('-').includes('dev'))
+      warnings.push(
+        i18n(
+          'This development build logs generated passwords. Use only for testing.',
+        ),
+      )
     return {
       name: configured
         ? i18n('Reset Admin Password')
@@ -169,11 +184,7 @@ export const setAdminPassword = sdk.Action.withoutInput(
       description: i18n(
         'Generate a random password for the local administrator.',
       ),
-      warning: configured
-        ? i18n(
-            'This replaces the current password and signs out existing sessions. The username and API keys stay unchanged.',
-          )
-        : null,
+      warning: warnings.join(' ') || null,
       group: null,
       visibility: 'enabled',
       allowedStatuses: 'only-stopped',
