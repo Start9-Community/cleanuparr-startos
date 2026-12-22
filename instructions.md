@@ -1,5 +1,13 @@
 # Cleanuparr
 
+## Documentation
+
+- [General settings](https://cleanuparr.github.io/docs/configuration/general/) ([source](https://github.com/Cleanuparr/Cleanuparr/blob/main/docs/docs/configuration/general/index.mdx)) — dry runs, authentication and status checks
+- [Queue cleaner](https://cleanuparr.github.io/docs/configuration/queue-cleaner/) ([source](https://github.com/Cleanuparr/Cleanuparr/blob/main/docs/docs/configuration/queue-cleaner/index.mdx)) — strike limits and removal conditions
+- [Download clients](https://cleanuparr.github.io/docs/configuration/download-client/) ([source](https://github.com/Cleanuparr/Cleanuparr/blob/main/docs/docs/configuration/download-client/index.mdx)) — connection settings and authentication
+
+## Getting set up
+
 1. In StartOS, run **Set Admin Password**. Save the username `admin` and the generated password in your password manager. Start Cleanuparr and sign in through **Web Interface**.
 2. Turn on **Dry Run** under **Settings → General**. Leave **Disable Auth for Local Addresses** off so requests through the StartOS proxy still require a login.
 3. For services on this server, start each one and run **Connect Radarr**, **Connect Sonarr** or **Connect qBittorrent** from Cleanuparr’s **Actions** in StartOS. Leave **Enable local connection** on. Wait for Cleanuparr to restart after each change.
@@ -19,9 +27,3 @@ If you already have an account, keep using your existing login. To replace a for
 Cleanuparr connects through APIs. Leave features that need direct filesystem access disabled, including orphaned file scans and hardlink checks.
 
 For private outbound traffic, route Cleanuparr through a tunnel before fetching remote blocklists or sending notifications. You can turn off **Status Check** in **Settings → General** to stop checking for upstream releases.
-
-## Documentation
-
-- [General settings](https://cleanuparr.github.io/docs/configuration/general/) ([source](https://github.com/Cleanuparr/Cleanuparr/blob/main/docs/docs/configuration/general/index.mdx)) — dry runs, authentication and status checks
-- [Queue cleaner](https://cleanuparr.github.io/docs/configuration/queue-cleaner/) ([source](https://github.com/Cleanuparr/Cleanuparr/blob/main/docs/docs/configuration/queue-cleaner/index.mdx)) — strike limits and removal conditions
-- [Download clients](https://cleanuparr.github.io/docs/configuration/download-client/) ([source](https://github.com/Cleanuparr/Cleanuparr/blob/main/docs/docs/configuration/download-client/index.mdx)) — connection settings and authentication
